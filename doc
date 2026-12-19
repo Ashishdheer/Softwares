@@ -1,26 +1,3 @@
-Aircraft and missiles
-
-1. Fighter speed limit: we cap fighters at 800 kt EAS (equivalent airspeed) at low height. Is that OK, or do you have a better number for the aircraft you expect?
-2. Supersonic sea-skimming missile: ours flies at up to Mach 2.85 near the sea. Public sources give Mach 2.0–2.8, depending on height. What top speed should we use?
-3. 250 kt rule: we keep civil aircraft at or below 250 kt below 10,000 ft. That is the US and ICAO practice. Does our airspace use the same rule? The Indian AIP would say.
-4. Wind: should the wind for airliners and fighters follow ICAO's standard wind (34 m/s at 10,000 ft, about 61 m/s at cruise height)? Right now it stays flat at 30–35 m/s above 3 km.
-
-Vessels
-
-5. Boat class: what does "boat" stand for: patrol boat, fishing boat or fast attack craft? Are the top speeds OK (boat 71 kt, skiff 62 kt)?
-6. Turning: are these limits OK?
-    Sideways acceleration: skiff 0.6 g, boat 0.4 g, ship 0.1 g.
-    Turning radius: skiff 28–70 m, boat 75–190 m, ship 250–900 m.
-7. Radar location: is the radar on the west coast, the northern east coast or the southern east coast? This sets the sea-current limit: 0.6 m/s now, or 1.5 m/s for the southern east coast.
-8. Vessel height: which option should we use?
-    The same 1.5–25 m for every class. Height can't give the class away, but a skiff can then appear as far out as a ship.
-    Per-class heights based on IMO: skiff 1–3 m, boat 3–8 m, ship 8–35 m.
-
-Radar
-
-9. Data sheet: are these values still correct?
-    Range 300 km, elevation 0–70°, fastest target Mach 3.
-    S-band, 2.9–3.3 GHz.
-    Accuracy: 30 m in range, 0.22° in azimuth, 0.5° in elevation.
-    Antenna height 14 m, report every 2.5 s.
-10. Manoeuvre flag: how does the radar's tracker decide when to set manoeuvre_state? We use 1 m/s² or 1°/s because the ICD doesn't say. If they don't know, can we keep ours?
+What top speed should the supersonic sea-skimming missile have near the sea?
+Are the ICD positions measured from the moving ship, or fixed to the earth?
+How does the real radar report height for surface tracks? If it simply reports 0 (sea level), I'll add that as an option.
